@@ -24,7 +24,7 @@
   };
   inputs = {
     systems.url = "github:nix-systems/default";
-    # FIXME: flake.lock pins this input to f667e4c3, GitHub's test merge of
+    # FIXME: flake.lock pins this input to f667e4c3, GitHub's test merge of https://github.com/Atry/private-overlay/issues/1906
     # NixOS/nixpkgs#569745 into master, so that this flake and the monorepo it is
     # developed in build the same derivations (the pin fixes texlive's minted under
     # Python 3.14 for the monorepo's other papers). GitHub regenerates a test-merge ref

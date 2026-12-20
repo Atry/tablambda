@@ -117,7 +117,7 @@ def compute_weak_head_normal_form(node: Node) -> Node | WeakHeadBottom:
             head = weak_head_normalize(function)
             match head:
                 case Var() | App():
-                    # FIXME: this exposes the real weak head normal form, and the fixpoint machinery
+                    # FIXME: this exposes the real weak head normal form, and the fixpoint machinery https://github.com/Atry/private-overlay/issues/1922
                     # cannot yet carry it. `test_scott_ast_decodes_and_executes` raises
                     # RecursionError from `fixpoints._core.fixpoint_cached_property` when it runs
                     # against a cold cache, and passes when earlier tests have already normalized

@@ -1087,6 +1087,32 @@
   Read operationally, a $\lambda$-term \emph{imperates} a computation, one reduction after another; tabling lets it \emph{declare} one instead, only what graph is built and how it is transformed, with equal values freely substitutable, while the recognition of a state already seen falls to the solver. This is the ideal we hold for the $\lambda$-calculus, a language in which a computation is \emph{declared}, not \emph{imperated}.
   \fi
 
+  % =====================================================================
+  % 【AI 使用声明，作者 2026-12-16 向 TFP 2027 程序委员会主席承诺修订版加入】
+  %   依据：作者 2026-12-16 回复主席询问的邮件（Tools / Extent / Research / Writing / Code / Verification
+  %   / 责任），内容以作者原话为准，不采用主席或他人的措辞，不添加作者未说过的事实（例如"参考文献逐条核对过"，
+  %   作者没有说过，不写；若属实可由作者补一句，Springer 书籍政策特别提醒 AI 会编造引用）。
+  %   政策：主席邮件指向 Springer Nature Book Publishing Policies 的 "AI Editorial Policies" 一节（2026-12-19 读）：
+  %   Amber 级使用"permitted with human oversight, verification, and transparency through disclosure"，须披露；
+  %   "Human accountability is non-transferable"，故末句写作者承担全部责任；Red 级禁止把 AI 生成的结论
+  %   "presenting them as human-derived"，故正文如实写结果提炼自与 AI 的实验和对话、作者的贡献是判断。
+  %   该节未规定披露的位置和措辞；LNCS 官方模板 samplepaper.tex 把致谢等放在参考文献前的 credits 环境里，
+  %   本声明照此放置；acmart 入口用不编号的节。
+  %   明确写出 Amber 级（作者裁定 2026-12-19："那么我们披露时应该明确说这是Amber级"），措辞照作者给主席邮件的
+  %   "falls under Springer Nature's Amber level"，并点名政策出处 AI Editorial Policies。
+  %   未写入正文的一点：邮件里"早期版本有大量定理、作者决定删去、现只留一个定义性的引理"属于写作历史，
+  %   读者用不上（paper-writing："Internal design history ... are cut"），留在此注释，不进正文；
+  %   作者若想让 PC 在论文中也看到这一点，可改为一句指向 Lemma~\ref{lem:mono-llt}。
+  %   人称用 "we"（作者裁定 2026-12-19："好的，改吧"）：we 是作者的自称，不分单复数，与正文一致，且匿名投稿版
+  %   （submission.tex）不会因 "the author" 暴露单作者；"we" 与 "the AI" 并列，分工仍无歧义。勿改回 "the author"。
+  \ifTablambdaLNCS\begin{credits}\subsubsection{\bilingual{Use of AI tools.}{AI 工具的使用。}}\else\section*{\bilingual{Use of AI Tools}{AI 工具的使用}}\fi
+  \ifPaperChinese
+  我们在本工作中全程使用了 Claude Code(Anthropic)。这一使用程度很大,属于 Springer Nature 的 AI 编辑政策中的 Amber 级。原始想法是我们的。本文给出的结果提炼自与该 AI 一起进行的实验以及与它的对话;我们判断了追求哪些方向,以及哪些结果是可靠的、值得呈现的。该 AI 在我们的指导下写出了大部分文本以及配套的代码;我们删去了其草稿中薄弱或不正确的部分,审阅了余下的文本,并经过多轮迭代指导该 AI 修订。我们对本文的内容承担全部责任,包括其正确性与原创性。
+  \else
+  We used Claude Code (Anthropic) throughout this work. The use was extensive and falls under the Amber level of Springer Nature's AI Editorial Policies. The original idea is ours. The results presented here were distilled from experiments conducted with the AI and from dialogue with it; we judged which directions to pursue and which results were sound and worth presenting. The AI wrote most of the text and the accompanying code under our direction; we removed weak or incorrect parts of its drafts, reviewed the remaining text, and directed the AI to revise it over many iterations. We take full responsibility for the content of the paper, including its correctness and originality.
+  \fi
+  \ifTablambdaLNCS\end{credits}\fi
+
   \fi % end \ifTablambdaBody (the main matter, Sections 1-6)
 
   % References follow the main matter and precede the appendix. This copy fires
